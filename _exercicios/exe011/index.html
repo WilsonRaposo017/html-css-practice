@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mídias em HTML5</title>
+</head>
+<body>
+    <h1>Imagens Dinámicas</h1>
+    <p>Tente abrir esse site em vários dispositivos diferentes ou simplesmente aumente e diminua o temanho do navegador</p>
+
+    <picture>
+        <source media="(max-width: 500px)" srcset="img/user.jpeg" type="image/jpeg">
+        <source media="(max-width: 750px)" srcset="img/1.png" type="image/png">
+        <source media="(max-width: 1050px)" srcset="img/2.png" type="image/png">
+        <img src="img/user.jpeg" alt="Grande">
+    </picture>
+
+    <h1>Reproduzindo Audios</h1>
+    <p>Reproduzindo Audios no HTML5</p>
+    <audio preload="metadata" controls autoplay>
+        <source src="mideas/Coloque Um Sorriso No Rosto.mp3" type="audio/mpeg">
+        <p>Nao pode</p>
+    </audio>
+
+</body>
+</html>

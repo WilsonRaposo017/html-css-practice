@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo do Hover</title>
+    <style>
+
+        div > p{
+            display: none;
+        }
+
+        div:hover > p{
+            display: block;
+        }
+        
+        div > p:hover{
+            background-color: rgb(93, 242, 230);
+            width: 180px;
+            border-radius: 30px;
+            outline: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+    <h1>Exemplo de Hover</h1>
+    <p>Passe o Mouse para ver seu nome</p>
+    <div>
+        <a href="#">Clique aqui!</a>
+        <p><strong>Nome:</strong> Wilson Raposo!</p>
+        <p><strong>Nome:</strong> Wilson Raposo!</p>
+        <p><strong>Nome:</strong> Wilson Raposo!</p>
+        <p><strong>Nome:</strong> Wilson Raposo!</p>
+        <p><strong>Nome:</strong> Wilson Raposo!</p>
+        <p><strong>Nome:</strong> Wilson Raposo!</p>
+        <p><strong>Nome:</strong> Wilson Raposo!</p>
+    </div>
+</body>
+</html>
