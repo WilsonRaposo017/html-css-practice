@@ -1,20 +1,32 @@
-# HTML5, CSS3 e desenvolvimento front-end
+# HTML5 e CSS3
 
-Repositório de estudo e prática dos fundamentos de desenvolvimento web front-end.
+Repositório dedicado ao estudo e à prática dos fundamentos de desenvolvimento web front-end.
 
-## Objetivo
+## Objectivo
 
-Consolidar conhecimentos de estruturação de páginas, estilização e comportamento de interfaces através de exercícios e pequenos projetos.
+Praticar a criação de páginas web, compreender a estrutura dos documentos HTML e aprender a controlar a apresentação visual com CSS.
+
+## Conteúdo
+
+O repositório está organizado como espaço de aprendizagem. Os exercícios e exemplos devem ser avaliados individualmente, porque podem representar diferentes etapas do estudo.
 
 ## Tecnologias
 
-- HTML5 — estrutura e semântica.
-- CSS3 — apresentação, layout e responsividade.
-- JavaScript — reservado para experiências e exercícios quando aplicável.
+- **HTML5:** estrutura, elementos semânticos, formulários e conteúdo.
+- **CSS3:** cores, tipografia, espaçamento, layouts e adaptação a ecrãs.
+- **JavaScript:** poderá ser utilizado em exercícios que precisem de comportamento interactivo.
+
+## Como estudar com este repositório
+
+1. Abre um exercício ou página.
+2. Identifica a estrutura HTML.
+3. Altera os estilos CSS e observa o resultado.
+4. Testa a página em diferentes tamanhos de ecrã.
+5. Regista o que aprendeste e corrige problemas encontrados.
 
 ## Estado
 
-Repositório de aprendizagem. Os conteúdos e exercícios serão organizados progressivamente à medida que forem revistos e documentados.
+Repositório de aprendizagem. A descrição dos exercícios será detalhada progressivamente, depois da revisão dos respectivos ficheiros.
 
 ## Autor
 
