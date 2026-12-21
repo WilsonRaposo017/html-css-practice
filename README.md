@@ -1,33 +1,41 @@
-# HTML5 e CSS3
+# Fundamentos de Front-end — HTML e CSS
 
-Repositório dedicado ao estudo e à prática dos fundamentos de desenvolvimento web front-end.
+Repositório de estudo e prática dos fundamentos que sustentam a construção de páginas web.
 
 ## Objectivo
 
-Praticar a criação de páginas web, compreender a estrutura dos documentos HTML e aprender a controlar a apresentação visual com CSS.
+Consolidar a capacidade de estruturar documentos com HTML e construir apresentações visuais com CSS, compreendendo como os elementos de uma página se relacionam.
 
-## Conteúdo
+## Conteúdos praticados
 
-O repositório está organizado como espaço de aprendizagem. Os exercícios e exemplos devem ser avaliados individualmente, porque podem representar diferentes etapas do estudo.
+- Estrutura básica de documentos HTML.
+- Elementos, atributos e semântica.
+- Ligações, imagens, listas e tabelas.
+- Formulários e campos de entrada.
+- Selectores, cores, tipografia e espaçamento em CSS.
+- Organização de layouts e adaptação a diferentes ecrãs.
+
+O conteúdo exacto de cada exercício deve ser consultado nas respectivas pastas e ficheiros.
 
 ## Tecnologias
 
-- **HTML5:** estrutura, elementos semânticos, formulários e conteúdo.
-- **CSS3:** cores, tipografia, espaçamento, layouts e adaptação a ecrãs.
-- **JavaScript:** poderá ser utilizado em exercícios que precisem de comportamento interactivo.
+- HTML5
+- CSS3
+- JavaScript, quando necessário em exercícios interactivos
 
-## Como estudar com este repositório
+## Como utilizar este repositório
 
-1. Abre um exercício ou página.
-2. Identifica a estrutura HTML.
-3. Altera os estilos CSS e observa o resultado.
-4. Testa a página em diferentes tamanhos de ecrã.
-5. Regista o que aprendeste e corrige problemas encontrados.
+1. Escolha um exercício.
+2. Leia o HTML e identifique a estrutura.
+3. Localize as regras CSS associadas.
+4. Faça uma alteração pequena e observe o resultado no navegador.
+5. Teste a página em diferentes larguras.
+6. Registe o problema encontrado e a forma como o resolveu.
 
 ## Estado
 
-Repositório de aprendizagem. A descrição dos exercícios será detalhada progressivamente, depois da revisão dos respectivos ficheiros.
+**Repositório de aprendizagem.** Os exercícios documentam prática e evolução dos fundamentos; não representam, por si só, uma aplicação de produção.
 
 ## Autor
 
-[Wilson Raposo Mbala](https://github.com/WilsonRaposo017)
+Wilson Raposo Mbala · [GitHub](https://github.com/WilsonRaposo017)
